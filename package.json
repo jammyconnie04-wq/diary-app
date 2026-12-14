@@ -1,0 +1,21 @@
+{
+  "name": "diary-app",
+  "version": "1.0.0",
+  "description": "Express + MongoDB 일기장",
+  "main": "local.js",
+  "scripts": {
+    "start": "node local.js",
+    "dev": "node --watch local.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

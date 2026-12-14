@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>나의 일기장</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>📔 나의 일기장</h1>
+    <button id="newBtn" class="primary">+ 새 일기</button>
+  </header>
+
+  <main>
+    <!-- 쓰기 / 수정 폼 -->
+    <section id="formSection" class="card hidden">
+      <h2 id="formTitle">새 일기 쓰기</h2>
+      <form id="diaryForm">
+        <label>날짜
+          <input type="date" id="date" required />
+        </label>
+        <label>제목
+          <input type="text" id="title" maxlength="100" placeholder="오늘의 제목" required />
+        </label>
+        <label>내용
+          <textarea id="content" rows="10" maxlength="10000" placeholder="오늘 있었던 일을 적어보세요" required></textarea>
+        </label>
+        <div class="actions">
+          <button type="button" id="cancelBtn">취소</button>
+          <button type="submit" class="primary" id="saveBtn">저장</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- 상세 보기 -->
+    <section id="detailSection" class="card hidden">
+      <p class="date" id="detailDate"></p>
+      <h2 id="detailTitle"></h2>
+      <p class="content" id="detailContent"></p>
+      <div class="actions">
+        <button type="button" id="backBtn">목록으로</button>
+        <button type="button" id="editBtn">수정</button>
+        <button type="button" id="deleteBtn" class="danger">삭제</button>
+      </div>
+    </section>
+
+    <!-- 목록 -->
+    <section id="listSection">
+      <p id="message" class="message"></p>
+      <ul id="diaryList"></ul>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

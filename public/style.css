@@ -1,0 +1,85 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  background: #f6f3ee;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 8px;
+}
+
+h1 { font-size: 24px; margin: 0; }
+h2 { margin-top: 0; }
+
+main { max-width: 720px; margin: 0 auto; padding: 8px 16px 40px; }
+
+button {
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+button:hover { background: #f0f0f0; }
+button.primary { background: #5b7f5b; color: #fff; border-color: #5b7f5b; }
+button.primary:hover { background: #4a6a4a; }
+button.danger { color: #c0392b; border-color: #e3b1ab; }
+button:disabled { opacity: 0.6; cursor: default; }
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.hidden { display: none; }
+
+form label { display: block; margin-bottom: 12px; font-size: 14px; font-weight: 600; }
+form input, form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 400;
+}
+form textarea { resize: vertical; line-height: 1.6; }
+
+.actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 12px; }
+
+#diaryList { list-style: none; padding: 0; margin: 0; }
+#diaryList li {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+#diaryList li:hover { background: #fbfaf7; }
+#diaryList .item-title { font-weight: 600; margin: 4px 0; }
+#diaryList .item-preview {
+  color: #777;
+  font-size: 14px;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.date { color: #888; font-size: 13px; margin: 0; }
+.content { white-space: pre-wrap; line-height: 1.7; }
+.message { color: #888; text-align: center; }
